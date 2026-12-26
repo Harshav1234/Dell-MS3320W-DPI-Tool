@@ -43,7 +43,7 @@ Tested status:
 ## Linux Verification Required  
 Before Linux support can be considered production-ready, verification is required for:  
 1. Fedora Linux -> Working, Read FEDORA_SETUP.MD inside fedora folder.  
-2. Debian Linux  
+2. Debian Linux  -> Working, Read FEDORA_SETUP.MD inside fedora folder.  
 Recommended test procedure:  
 1. Connect Dell MS3320W receiver.  
 2. Run application with appropriate HID permissions.  
@@ -60,6 +60,5 @@ Recommended test procedure:
 ## Notice  
 This project is currently intended primarily for Windows systems.  
 Linux functionality has been added based on the HID communication implementation; however, device-specific validation is still required before Linux support can be officially confirmed.  
-Windows support status: ✅ Verified  
-Linux support status: ⚠ Verification Required  
-Lnux Support -> Working on fedora
+Windows support -> Working
+Lnux Support -> Working on fedora and debian
